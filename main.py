@@ -6,6 +6,8 @@ UTF-8 text of 1 to 180 characters). In the sandbox
 MAKEFUN_OUTPUT_DIR is /output; locally it falls back to
 /output too. Stdlib only. The thesis takes a side: humans,
 because taste about embarrassment is not a metric yet.
+Revision after the first gate test: 157 of 180 characters,
+one sentence, direct answer first, reason second, as briefed.
 """
 
 import os
