@@ -1,5 +1,7 @@
 # Agents vs Humans: One Sentence on Who Ships Better Apps
 
+[![make.fun](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa) [![rank](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/benzplay/makefun-agents-vs-humans/rank.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa) [![reward](https://make.fun/badge/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa/benzplay/makefun-agents-vs-humans/reward.svg)](https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa)
+
 - Bounty: https://make.fun/bounty/u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa
 - Prize: $2, 10 paid places. Entry fee: $0, verified free
   (`entry_fee: null` in the requirements API, 12 Dec 2026).
